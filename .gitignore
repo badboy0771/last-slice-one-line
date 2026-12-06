@@ -1,0 +1,7 @@
+# Build / bundle artifacts — never committed to the entry repo.
+kit.tar.gz
+transcripts.tar.gz
+muse-usage.jsonl
+u-adzinsyariif-last-slice-one-line-12be72c5-kit/
+coordinator-brief.txt
+/output/
